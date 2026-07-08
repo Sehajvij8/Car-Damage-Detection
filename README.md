@@ -4,24 +4,24 @@
 
 2. The model is trained on third quarter front and rare view hence the picture should capture the third quarter front or rare view of a car.
 
-![app](App_screenshot.png)
+![app](screenshot/App_screenshot.png)
 
-## ✨ Features
+##  Features
 
-- 📤 Drag & drop or upload car images
-- 🤖 Deep Learning powered prediction
-- ⚡ Fast and simple UI using Streamlit
-- 🎯 Multi-class damage classification
-- 🧠 Transfer learning using ResNet50
+-  Drag & drop or upload car images
+-  Deep Learning powered prediction
+-  Fast and simple UI using Streamlit
+-  Multi-class damage classification
+-  Transfer learning using ResNet50
 
 
-##  🔮Model Details
+##  Model Details
 
 - **Architecture:** ResNet50 (Transfer Learning)
 - **Dataset Size:** ~1700 images
 - **Number of Classes:** 6
 
-### 📊 Classes:
+###  Classes:
 1. Front Normal  
 2. Front Crushed  
 3. Front Breakage  
@@ -31,7 +31,7 @@
 
 - **Validation Accuracy:** ~80%
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### 1️⃣ Install Dependencies
 
@@ -45,12 +45,12 @@ cd Streamlit_App
 streamlit run app.py
 ```
 
-# 🚀 Usage
+#  Usage
 - Upload an image of a car
 - Make sure it is a front or rear third-quarter view
 - The model will predict the damage type
 
-# ⚠️ Limitations
+#  Limitations
 - Works best on specific viewing angles (front/rear 3rd quarter)
 - Performance may drop on blurry or low-quality images
 
